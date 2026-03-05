@@ -1,0 +1,12 @@
+[x] Create a function named calculate_factorial that takes an integer and returns its factorial.
+[x] Create a function named is_palindrome that checks if a given string reads the same forwards and backwards.
+[x] Create a function named generate_primes that generates a list of prime numbers up to a given integer limit.
+[x] Create a function named reverse_list that reverses a generic list without using Python's built-in reverse() or slicing shortcuts like [::-1].
+[x] Create a function named count_character_frequency that takes a string and returns a dictionary with the frequency of each character.
+[x] Create a class named Vector2D representing a 2-dimensional vector with methods for vector addition and calculating the dot product.
+[x] Create a function named bubble_sort that sorts a list of numbers using the bubble sort algorithm.
+[x] Create a function named find_longest_common_prefix that finds the longest common prefix string amongst an array of strings.
+[x] Create a function named merge_sorted_lists that takes two sorted lists and merges them into a single sorted list.
+[x] Create a function named roman_to_integer that converts a Roman numeral string (e.g., 'XIV') to its integer equivalent.
+[x] Refactor all existing mathematical and logic functions into a single class named AgentToolkit to organize the code better.
+[x] Add comprehensive Google-style docstrings (including Args and Returns blocks) to every single function and class in the file to ensure the codebase is well documented.
